@@ -2,7 +2,7 @@
 
 # TextCom
 
-인터컴의 대화를 텍스트로 변환하는 윈도우즈, 맥오에스용 앱
+인터컴의 대화를 텍스트로 변환하는 Windows, MacOS용 앱
 
 ![TextCom에서 오디오 입력을 선택하고 인식을 시작하면 공연 인터컴 대화가 자막으로 표시되는 모습](assets/textcom-demo.gif)
 
