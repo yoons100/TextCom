@@ -1,4 +1,4 @@
-![Platform](https://img.shields.io/badge/platform-MacOS%20%7C%20Windows-6d9fba) [![Release](https://img.shields.io/badge/Release-V0.6.10-fc1ba6)](https://github.com/yoons100/TextCom/releases) [![License](https://img.shields.io/github/license/yoons100/TextCom)](https://github.com/yoons100/TextCom/blob/main/LICENSE)
+![Platform](https://img.shields.io/badge/platform-MacOS%20%7C%20Windows-6d9fba) [![Release](https://img.shields.io/badge/Release-V0.6.10.r2-fc1ba6)](https://github.com/yoons100/TextCom/releases) [![License](https://img.shields.io/github/license/yoons100/TextCom)](https://github.com/yoons100/TextCom/blob/main/LICENSE)
 
 # TextCom
 
