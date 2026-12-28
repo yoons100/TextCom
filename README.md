@@ -6,6 +6,8 @@
 
 ![TextCom에서 오디오 입력을 선택하고 인식을 시작하면 공연 인터컴 대화가 자막으로 표시되는 모습](assets/textcom-demo.gif)
 
+<a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup.exe"><img src="assets/download-windows.png" width="170" alt="Windows x64용 최신 TextCom 설치 파일 다운로드 (EXE)"></a> &nbsp; <a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup-macOS.dmg"><img src="assets/download-macos.png" width="170" alt="macOS 14 이상 Apple Silicon용 최신 TextCom 설치 파일 다운로드 (DMG)"></a>
+
 ---
 
 `아까 연출이 뭐라고 얘기했지?`  
@@ -23,7 +25,3 @@
 ---
 앱 자체 용량은 얼마 안되지만,  
 인터넷 연결없이 사용하는 언어모델이 필요해서 총 설치용량은 3Gb~5Gb 정도 됩니다.  
-
-## 최신 버전 다운로드
-
-<a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup.exe"><img src="assets/download-windows.png" width="210" alt="Windows x64용 최신 TextCom 설치 파일 다운로드 (EXE)"></a> &nbsp; <a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup-macOS.dmg"><img src="assets/download-macos.png" width="210" alt="macOS 14 이상 Apple Silicon용 최신 TextCom 설치 파일 다운로드 (DMG)"></a>
