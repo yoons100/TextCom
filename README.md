@@ -1,4 +1,4 @@
-![Platform](https://img.shields.io/badge/platform-MacOS%20%7C%20Windows-6d9fba) [![Release](https://img.shields.io/badge/Release-V0.6.10.r2-fc1ba6)](https://github.com/yoons100/TextCom/releases) [![License](https://img.shields.io/github/license/yoons100/TextCom)](https://github.com/yoons100/TextCom/blob/main/LICENSE)
+![Platform](https://img.shields.io/badge/platform-MacOS%20%7C%20Windows-6d9fba) [![Mac 0.6.11 · Windows 0.6.10-r2](https://img.shields.io/badge/Release-Mac%200.6.11%20%7C%20Windows%200.6.10--r2-fc1ba6)](https://github.com/yoons100/TextCom/releases) [![License](https://img.shields.io/github/license/yoons100/TextCom)](https://github.com/yoons100/TextCom/blob/main/LICENSE)
 
 # TextCom
 
@@ -6,7 +6,7 @@
 
 ![TextCom에서 오디오 입력을 선택하고 인식을 시작하면 공연 인터컴 대화가 자막으로 표시되는 모습](assets/textcom-demo.gif)
 
-<a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup.exe"><img src="assets/download-windows.png" width="170" alt="Windows x64용 최신 TextCom 설치 파일 다운로드 (EXE)"></a> &nbsp; <a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup-macOS.dmg"><img src="assets/download-macos.png" width="170" alt="macOS 14 이상 Apple Silicon용 최신 TextCom 설치 파일 다운로드 (DMG)"></a>
+<a href="https://github.com/yoons100/TextCom/releases/download/v0.6.10-r2/TextCom-Setup.exe" title="Windows 0.6.10-r2"><img src="assets/download-windows.png" width="170" alt="Windows x64용 TextCom 0.6.10-r2 설치 파일 다운로드 (EXE)"></a> &nbsp; <a href="https://github.com/yoons100/TextCom/releases/download/v0.6.11/TextCom-Setup-macOS.dmg" title="Mac 0.6.11"><img src="assets/download-macos.png" width="170" alt="macOS 14 이상 Apple Silicon용 TextCom 0.6.11 설치 파일 다운로드 (DMG)"></a>
 
 ---
 
