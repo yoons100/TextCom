@@ -8,7 +8,7 @@
 
 TextCom turns intercom conversations into on-screen captions on Windows and macOS.
 
-![TextCom demo showing how to select an audio input and start captioning a live show's intercom feed](assets/textcom-demo.gif)
+![TextCom demo showing how to select an audio input and start captioning a live show's intercom feed](assets/textcom-demo-en.gif)
 
 <a href="https://github.com/yoons100/TextCom/releases/download/v0.6.10-r2/TextCom-Setup.exe" title="Windows 0.6.10-r2"><img src="assets/download-windows.png" width="170" alt="Download TextCom 0.6.10-r2 for Windows x64 (EXE)"></a> &nbsp; <a href="https://github.com/yoons100/TextCom/releases/download/v0.6.11/TextCom-Setup-macOS.dmg" title="Mac 0.6.11"><img src="assets/download-macos.png" width="170" alt="Download TextCom 0.6.11 for Apple Silicon Macs running macOS 14 or later (DMG)"></a>
 
