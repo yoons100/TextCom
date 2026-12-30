@@ -2,7 +2,7 @@
   <a href="README.md">한국어</a> &nbsp;|&nbsp; <strong>English</strong>
 </div>
 
-![Platform](https://img.shields.io/badge/platform-MacOS%20%7C%20Windows-6d9fba) [![Mac 0.6.11 · Windows 0.6.13](https://img.shields.io/badge/Release-Mac%200.6.11%20%7C%20Windows%200.6.13-fc1ba6)](https://github.com/yoons100/TextCom/releases) [![License](https://img.shields.io/github/license/yoons100/TextCom)](https://github.com/yoons100/TextCom/blob/main/LICENSE)
+![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-6d9fba) [![Mac 0.6.13 · Windows 0.6.13](https://img.shields.io/badge/Release-Mac%200.6.13%20%7C%20Windows%200.6.13-fc1ba6)](https://github.com/yoons100/TextCom/releases) [![License](https://img.shields.io/github/license/yoons100/TextCom)](https://github.com/yoons100/TextCom/blob/main/LICENSE)
 
 # TextCom
 
@@ -10,7 +10,7 @@ TextCom turns intercom conversations into on-screen captions on Windows and macO
 
 ![TextCom demo showing how to select an audio input and start captioning a live show's intercom feed](assets/textcom-demo-en.gif)
 
-<a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup.exe" title="Windows 0.6.13"><img src="assets/download-windows.png" width="170" alt="Download TextCom 0.6.13 for Windows x64 (EXE)"></a> &nbsp; <a href="https://github.com/yoons100/TextCom/releases/download/v0.6.11/TextCom-Setup-macOS.dmg" title="Mac 0.6.11"><img src="assets/download-macos.png" width="170" alt="Download TextCom 0.6.11 for Apple Silicon Macs running macOS 14 or later (DMG)"></a>
+<a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup.exe" title="Windows 0.6.13"><img src="assets/download-windows.png" width="170" alt="Download TextCom 0.6.13 for Windows x64 (EXE)"></a> &nbsp; <a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup-macOS.dmg" title="Mac 0.6.13"><img src="assets/download-macos.png" width="170" alt="Download TextCom 0.6.13 for Apple Silicon Macs running macOS 14 or later (DMG)"></a>
 
 ---
 
@@ -30,5 +30,9 @@ The app itself is small. Allow 3–5 GB of disk space for the app and the speech
 
 ---
 
-**Tip**  
-Route the intercom feed to CH 1 and a reference feed from the PA to CH 2. This helps TextCom filter out singers’ and presenters’ voices so it can transcribe the crew more accurately.
+**Audio setup**
+
+Select the intercom as the first input and a feed from the PA as the reference. This helps keep singers’ and presenters’ voices out of the crew’s captions.
+
+- With one interface, connect the intercom to CH 1 and the PA to CH 2.
+- With two interfaces, you can use CH 1 on each. TextCom automatically compensates for timing differences between the inputs.
