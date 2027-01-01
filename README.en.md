@@ -2,7 +2,7 @@
   <a href="README.md">한국어</a> &nbsp;|&nbsp; <strong>English</strong>
 </div>
 
-![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-6d9fba) [![Mac 0.6.13 · Windows 0.6.13](https://img.shields.io/badge/Release-Mac%200.6.13%20%7C%20Windows%200.6.13-fc1ba6)](https://github.com/yoons100/TextCom/releases) [![License](https://img.shields.io/github/license/yoons100/TextCom)](https://github.com/yoons100/TextCom/blob/main/LICENSE)
+![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-6d9fba) [![Mac 0.6.16 · Windows 0.6.15](https://img.shields.io/badge/Release-Mac%200.6.16%20%7C%20Windows%200.6.15-fc1ba6)](https://github.com/yoons100/TextCom/releases/latest) [![License](https://img.shields.io/github/license/yoons100/TextCom)](https://github.com/yoons100/TextCom/blob/main/LICENSE)
 
 # TextCom
 
@@ -10,7 +10,7 @@ TextCom turns intercom conversations into on-screen captions on Windows and macO
 
 ![TextCom demo showing how to select an audio input and start captioning a live show's intercom feed](assets/textcom-demo-en.gif)
 
-<a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup.exe" title="Windows 0.6.13"><img src="assets/download-windows.png" width="170" alt="Download TextCom 0.6.13 for Windows x64 (EXE)"></a> &nbsp; <a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup-macOS.dmg" title="Mac 0.6.13"><img src="assets/download-macos.png" width="170" alt="Download TextCom 0.6.13 for Apple Silicon Macs running macOS 14 or later (DMG)"></a>
+<a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup.exe" title="Windows 0.6.15"><img src="assets/download-windows.png" width="170" alt="Download TextCom 0.6.15 for Windows x64 (EXE)"></a> &nbsp; <a href="https://github.com/yoons100/TextCom/releases/latest/download/TextCom-Setup-macOS.dmg" title="Mac 0.6.16"><img src="assets/download-macos.png" width="170" alt="Download TextCom 0.6.16 for Apple Silicon Macs running macOS 14 or later (DMG)"></a>
 
 ---
 
